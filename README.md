@@ -6,6 +6,8 @@
 
 # XOutput
 
+> **Community fork:** This repository continues development of [XOutput 3.x](https://github.com/csutorasa/XOutput/tree/3.x) after the upstream project was archived. Planned enhancements include PS4 LED customization, battery indication, and improved rumble/haptic feedback. The unreleased 4.x architecture is not maintained here.
+
 If you have an older or not supported game controller (gamepad, wheel, joystick, etc.),
 but XBox 360 controllers are supported you can use this software and enjoy gaming with your controller.
 
